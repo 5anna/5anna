@@ -1,5 +1,5 @@
 ## Hello world 👋
 
 🔭 Ongoing private projects and internal work
-🌱 Constantly learning bit by bit 
+<br>🌱 Constantly learning bit by bit 
 
